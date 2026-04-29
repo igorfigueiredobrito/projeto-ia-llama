@@ -1,0 +1,18 @@
+# Dependências do Node
+node_modules/
+dist/
+.env
+.env.local
+
+# Dependências do Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Banco de Dados
+chat_history.db
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
